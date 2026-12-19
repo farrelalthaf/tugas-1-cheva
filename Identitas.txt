@@ -1,0 +1,4 @@
+Nama: Farrel Althaf An-Nasai
+NIM: 607062500033
+Prodi: D3 Rekayasa Perangkat Lunak Aplikasi
+Divisi: Backend
